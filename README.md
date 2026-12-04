@@ -1,7 +1,7 @@
 # OEIS A046747: reference for singularity asymptotics (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted** (lab registry, 4 Dec 2026).
 
 - [A046747](https://oeis.org/A046747), Hu, Song and Wu, arXiv:2609.39463 (preprint): **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing for this entry (A057982 has the reference); Irmatov's earlier claim (arXiv:2004.03400) is disputed (Jain, Sah and Sawhney, arX). Certificate: complete.
 
